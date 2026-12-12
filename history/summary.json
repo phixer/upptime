@@ -10,13 +10,12 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 315,
-    "timeDay": 249,
-    "timeWeek": 266,
-    "timeMonth": 313,
+    "time": 314,
+    "timeDay": 216,
+    "timeWeek": 242,
+    "timeMonth": 310,
     "timeYear": 306,
     "dailyMinutesDown": {
-      "2025-12-12": 16,
       "2025-12-13": 28
     }
   },
@@ -31,13 +30,12 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 308,
-    "timeDay": 94,
-    "timeWeek": 234,
-    "timeMonth": 202,
+    "time": 307,
+    "timeDay": 95,
+    "timeWeek": 197,
+    "timeMonth": 198,
     "timeYear": 217,
     "dailyMinutesDown": {
-      "2025-12-12": 16,
       "2025-12-13": 28
     }
   },
@@ -53,12 +51,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 229,
-    "timeDay": 117,
-    "timeWeek": 163,
-    "timeMonth": 156,
+    "timeDay": 85,
+    "timeWeek": 148,
+    "timeMonth": 153,
     "timeYear": 184,
     "dailyMinutesDown": {
-      "2025-12-12": 16,
       "2025-12-13": 28
     }
   },
@@ -74,12 +71,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 236,
-    "timeDay": 95,
-    "timeWeek": 155,
-    "timeMonth": 161,
+    "timeDay": 112,
+    "timeWeek": 136,
+    "timeMonth": 159,
     "timeYear": 191,
     "dailyMinutesDown": {
-      "2025-12-12": 16,
       "2025-12-13": 28
     }
   },
@@ -95,12 +91,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 242,
-    "timeDay": 91,
-    "timeWeek": 149,
-    "timeMonth": 171,
+    "timeDay": 129,
+    "timeWeek": 135,
+    "timeMonth": 170,
     "timeYear": 186,
     "dailyMinutesDown": {
-      "2025-12-12": 16,
       "2025-12-13": 28
     }
   },
@@ -116,12 +111,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 517,
-    "timeDay": 289,
-    "timeWeek": 493,
-    "timeMonth": 531,
+    "timeDay": 283,
+    "timeWeek": 454,
+    "timeMonth": 522,
     "timeYear": 548,
     "dailyMinutesDown": {
-      "2025-12-12": 16,
       "2025-12-13": 28,
       "2025-12-24": 19,
       "2026-03-09": 75
